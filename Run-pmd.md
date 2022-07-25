@@ -20,7 +20,7 @@ In this case, since you are performing *NVE* -MD simulation of bcc-W,
 the total energy conserves conpensating the deviations of kinetic and
 potential energies.
 
-![image](./figs/graph_energy-steps.png)
+![graph_energy-steps](https://user-images.githubusercontent.com/6027630/180703305-5d452fc4-0131-4426-92bd-831f8e1631b7.png)
 
 !!! Note
     The format ot `out.erg` is a bit changed from that of before 2018-11-01
