@@ -17,7 +17,7 @@ package.
 ## What does fitpot do?
 
 In the *fitpot*, the following loss function is minimized by optimizing
-potential parameters $\{ w \}$.
+potential parameters $\{ w \}$  .
 
 $$\mathcal{L}(\{w\}) = \frac{1}{\eta N_s}\sum_s^{N_s} \left[ \Delta E^2 +\sum_i^{N^s_\mathrm{a}}\left| \Delta \boldsymbol{F}_i\right|^2 +\left| \Delta \sigma \right|^2\right]$$
 
