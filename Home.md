@@ -19,7 +19,6 @@ This is a documentation of **Nagoya Atomistic-simulation Package
 - [Introduction](Introduction)
 - [Install](Install)
 
-------------------------------------------------------------------------
 
 ## How to cite nap
 
@@ -27,13 +26,12 @@ This is a documentation of **Nagoya Atomistic-simulation Package
 - [R. Kobayashi, Y. Miyaji, K. Nakano, M. Nakayama, APL Materials 8, 081111 (2020)](https://aip.scitation.org/doi/10.1063/5.0015373) for *nap* package and/or *fp.py* program.
 - [Kobayashi, Ryo, Daniele Giofré, Till Junge, Michele Ceriotti, and William Arthur Curtin. Physical Review Materials 1, 53604--11 (2017)](https://journals.aps.org/prmaterials/abstract/10.1103/PhysRevMaterials.1.053604) for *fitpot* program and/or neural-network (NN) potential.
 
-------------------------------------------------------------------------
 
 ## License
 
 The **nap** is distributed under the MIT license, please see the license statement in the GitHub repository.
 
-------------------------------------------------------------------------
+
 
 ## Contact
 
@@ -42,7 +40,6 @@ kobayashi.ryo [at] nitech.ac.jp
 [Department of Physical Science and Engineering](http://phse.web.nitech.ac.jp/en/index.html),  
 [Nagoya Institute of Technology](https://www.nitech.ac.jp/eng/index.html)
 
-------------------------------------------------------------------------
 
 ## Acknowledgements
 
