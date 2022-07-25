@@ -13,7 +13,7 @@ target values w.r.t. optimizing parameters are not required.
 
 ## Setup
 
-See [Install](./install.md) for the setup of *nappy*.
+See [Install](Install) for the setup of *nappy*.
 Once *nappy* is installed, the command *napopt* will be available.
 *napopt* calls *fp.py* python program at *nap/nappy/fitpot/fp.py*, so directory calling *fp.py* should work as well.
 
