@@ -44,7 +44,7 @@ And there are some optional files required by the *pmd* if you use
 interatomic potentials that require input parameters from files such as
 `in.params.xxx`.
 
-![image](./figs/pmd.png)
+![pmd](https://user-images.githubusercontent.com/6027630/180703404-aa2b9cec-545a-49e2-9696-877c85bb989d.png)
 
 After running *pmd* , some output files appear in the same directory.
 
