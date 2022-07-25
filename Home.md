@@ -13,7 +13,11 @@ This is a documentation of **Nagoya Atomistic-simulation Package
 - **nap** is hosted at Github: <https://github.com/ryokbys/nap>
 - **Nagoya** is the name of a city in Japan, where the project started.
 
-See the [Introduction page](Introduction) for more details...
+
+## Links in this wiki
+
+- [Introduction](Introduction)
+- [Install](Install)
 
 ------------------------------------------------------------------------
 
