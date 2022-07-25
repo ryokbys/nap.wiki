@@ -4,8 +4,6 @@
 This is a documentation of **Nagoya Atomistic-simulation Package
 (nap)**.
 
-[link to Introduction](Introduction)
-
 - **nap** consists of the following programs and utilities:
     - *pmd*: Fortran program of massively parallel molecular dynamics
     - *fitpot*: Fortran program for fitting the parameters of neural-network potential
@@ -14,6 +12,8 @@ This is a documentation of **Nagoya Atomistic-simulation Package
         - *fp.py or napopt*: fitting the parameters of classical potentials
 - **nap** is hosted at Github: <https://github.com/ryokbys/nap>
 - **Nagoya** is the name of a city in Japan, where the project started.
+
+See the [Introduction page](Introduction) for more details...
 
 ------------------------------------------------------------------------
 
