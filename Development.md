@@ -39,7 +39,7 @@ atom-configuration file as, :
 The cell information actually used in the code is the matrix,
 $\mathbf{h}$, defined as,
 
-$$\begin{aligned}
+$$ \begin{aligned}
 \begin{equation}
    \mathbf{h} = l \times (\mathbf{a},\mathbf{b},\mathbf{c})= l \times
    \begin{pmatrix}
@@ -48,7 +48,7 @@ $$\begin{aligned}
    a_z & b_z & c_z
    \end{pmatrix}.
 \end{equation}
-\end{aligned}$$
+\end{aligned} $$
 
 ------------------------------------------------------------------------
 
